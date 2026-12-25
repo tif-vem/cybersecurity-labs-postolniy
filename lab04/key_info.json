@@ -1,0 +1,8 @@
+{
+  "algorithm": "Ed25519",
+  "kdf": "PBKDF2-HMAC-SHA256",
+  "iterations": 600000,
+  "salt_base64": "nU6BN2/Z+OFpT7ctL8BSFw==",
+  "owner_label": "Постольный Ярослав Юрийовыч",
+  "note": "Навчальна похідна від ПІБ, дати народження та секретної фрази."
+}
